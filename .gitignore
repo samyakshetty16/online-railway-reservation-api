@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# Environment variables (SENSITIVE - never upload)
+.env
+
+# Database
+*.db
+*.sqlite3
+
+# Test/debug scripts
+check_db.py
+inspect_columns.py
+test_models.py
+test_train.py
+test_bcrypt.py
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,6 @@
+from app.repositories.user_repository import UserRepository
+from app.repositories.train_repository import TrainRepository
+from app.repositories.reservation_repository import ReservationRepository
+from app.repositories.passenger_repository import PassengerRepository
+from app.repositories.payment_repository import PaymentRepository
+from app.repositories.cancellation_repository import CancellationRepository
